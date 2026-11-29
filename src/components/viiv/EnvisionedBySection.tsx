@@ -65,7 +65,7 @@ export function EnvisionedBySection() {
                     IIM Kozhikode Alumnus
                   </span>
                   <span className="text-[10px] font-medium text-[color:var(--text-soft)]">
-                    Startup Leadership Experience
+                    13+ Years of Startup Experience
                   </span>
                 </span>
               </div>
@@ -82,7 +82,7 @@ export function EnvisionedBySection() {
                 <p>
                   Arunmozhivarman Ramachandran brings{" "}
                   <strong className="font-semibold text-[color:var(--vil-navy)]">
-                    leadership experience
+                    13+ years of experience
                   </strong>{" "}
                   across high-growth startups, including{" "}
                   <strong className="font-semibold text-[color:var(--vil-navy)]">
