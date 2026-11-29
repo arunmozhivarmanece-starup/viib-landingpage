@@ -259,7 +259,7 @@ export const howToApplyTrust = {
   eyebrow: "Meet VIIV",
   headline: "See Who's Behind VIIV",
   items: [
-    { title: "Meet the Founder", href: "/degree/about", body: "Arunmozhivarman Ramachandran — IIM Kozhikode alumnus, with experience leading startup teams." },
+    { title: "Meet the Founder", href: "/degree/about", body: "Arunmozhivarman Ramachandran — IIM Kozhikode alumnus, 13+ years in startups." },
     { title: "Head of Placements", href: "/degree/program", body: "Khushbu Ranjan — 8+ years of corporate hiring and talent acquisition." },
     { title: "Mentor Network", href: "/degree/campus-life/community", body: "100+ mentors from Microsoft, Amazon, IBM, HDFC Bank, Unilever and more." },
     { title: "University / Degree Partnership", href: "/", body: "Kalasalingam Academy of Research and Education (KARE) — UGC-recognised, NAAC A++." },
