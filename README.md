@@ -1,3 +1,5 @@
+See [VIIV website architecture](ARCHITECTURE.md) for the site design, content sources, integrations, and release workflow.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
