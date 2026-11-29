@@ -131,7 +131,7 @@ export const navItems: readonly NavItem[] = [
     // },
   },
   {
-    label: "Full-Stack Business",
+    label: "VIIV Full-Stack Business",
     href: "/full-stack-business",
   },
   {
