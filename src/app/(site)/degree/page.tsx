@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { BentoSection } from "@/components/viiv/BentoSection";
 import { CompanyOrbit } from "@/components/viiv/CompanyOrbit";
 import { CredentialsSection } from "@/components/viiv/CredentialsSection";
@@ -11,6 +12,10 @@ import { MentorsSectionVelocityScroll } from "@/components/viiv/MentorsSectionVe
 import { StatusQuoSection } from "@/components/viiv/StatusQuoSection";
 import { SectionShell } from "@/components/viiv/SectionShell";
 import { Reveal } from "@/components/viiv/motion";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function HomePage() {
   return (

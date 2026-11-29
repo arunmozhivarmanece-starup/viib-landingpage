@@ -30,11 +30,11 @@ const ogImagePath = latestOgImagePath();
 export const metadata: Metadata = {
   title: site.seo.title,
   description: site.seo.description,
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/full-stack-business" },
   openGraph: {
     type: "website",
     locale: site.locale,
-    url: "/",
+    url: "/full-stack-business",
     siteName: site.fullBrand,
     title: site.seo.title,
     description: site.seo.description,

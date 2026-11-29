@@ -3,7 +3,8 @@ import type { MetadataRoute } from "next";
 const BASE_URL = "https://www.viivindia.com";
 
 const STATIC_ROUTES = [
-  "/degree",
+  "/",
+  "/full-stack-business",
   "/degree/about",
   "/degree/admissions",
   "/degree/admissions/eligibility",
@@ -36,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return STATIC_ROUTES.map((route) => ({
     url: `${BASE_URL}${route}`,
     lastModified: new Date(),
-    changeFrequency: route === "/degree" ? "weekly" : "monthly",
-    priority: route === "/degree" ? 1 : route === "/degree/program" || route === "/degree/admissions/how-to-apply" ? 0.9 : 0.7,
+    changeFrequency: route === "/" ? "weekly" : "monthly",
+    priority: route === "/" ? 1 : route === "/degree/program" || route === "/degree/admissions/how-to-apply" ? 0.9 : 0.7,
   }));
 }
